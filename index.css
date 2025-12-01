@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background:hsl(241, 100%, 89%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family:system-ui ;
+
+}
+.content{
+    background:hsl(0, 0%, 100%);
+    width: 600px;
+    height: 400px;
+    border-radius: 25px;
+    display: flex;
+    
+  
+}
+.box-result{
+    background: linear-gradient(hsl(252, 100%, 67%),hsl(241, 81%, 54%));
+    width: 50%;
+    height: 100%;
+    border-radius: 20px ;
+    display: grid;
+    align-items: center;
+    text-align: center;
+    color: white;
+  
+    
+}
+
+
+.circle{
+    background: linear-gradient(hsla(256, 72%, 46%, 1),hsla(241, 72%, 46%, 0));
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 30px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+.content .box-result p{
+    font-size: 18;
+    width: 230px;
+   margin: auto;
+   padding: 30px;
+   color: rgba(255, 255, 255, 0.646);
+    
+}
+
+.content .box-result h3{
+    color: rgba(255, 255, 255, 0.646);
+    height: 10px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.content .box-result h2{
+    height: 5px;
+    font-weight: 500;
+
+}
+
+.cir76{
+    font-size: 55px;
+    font-weight: 700;
+    height: 5px;
+    
+}
+.circle p{
+    text-align: center;
+    height: 30px;
+    color: rgba(255, 255, 255, 0.646);
+}
+
+.box-summary{
+    width: 50%;
+   text-align: center;
+    padding: 0 25px;
+    position: relative;
+
+}
+
+.box-summary button{
+     margin-top: 23px;
+     width: 95%;
+     height: 45px;
+     border-radius: 30px;
+     border: none;
+     background: hsl(224, 30%, 27%);
+     color: white;
+     font-size: 16px;
+    
+}
+
+.box-summary h2{
+    text-align:start ;
+    margin-left: 5px;
+    margin-top: 20px;
+    color: rgba(0, 0, 0, 0.64);  
+}
+
+
+.reaction, .memory ,.verbal ,.visual{
+   text-align: center;
+  display: flex;
+  border-radius: 10px;
+  margin-top: 20px;
+  height: 42px;
+  
+  
+}
+
+.i{
+   margin: auto;
+   margin-left: 10px;
+
+}
+
+.text{
+    margin:auto ;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.number{
+    margin: auto;
+     font-weight: 500;
+    
+}
+
+.reaction .i{
+    color: rgb(255, 3, 104);
+}
+.reaction .text{
+    color: rgb(255, 3, 104);
+    width: 140px;
+    text-align: start;
+}
+
+
+.memory .text{
+    color: rgb(240, 228, 5);
+    
+    width: 140px;
+    text-align: start;
+}
+.memory .i{
+    color: rgb(232, 221, 3);
+}
+
+
+.verbal .text{
+    color: rgb(0, 255, 204);
+    
+    width: 140px;
+    text-align: start;
+}
+.verbal .i{
+    color: rgb(0, 255, 204);
+}
+
+
+.visual .text{
+    color: rgb(56, 30, 255);
+    width: 140px;
+    text-align: start;
+}
+.visual .i{
+    color: rgb(56, 30, 255);
+}
+
+
+
+
+.reaction{
+    background: rgba(255, 3, 104, 0.101);
+}
+
+.memory{
+    background: rgba(255, 242, 0, 0.101);
+}
+.verbal{
+    background: rgba(0, 255, 204, 0.101);
+}
+.visual{
+    background: rgba(56, 30, 255, 0.101);
+}
+
+span{
+    color: rgba(0, 0, 0, 0.502);
+}
+@media(min-width:375px) and (max-width:700px){
+ .content{
+    display: grid;
+    height: 50%;
+    
+    margin: auto;
+    align-items: center;
+    
+ }
+ .box-result{
+    margin: auto;
+
+   
+ }
+ .box-summary{
+     margin: auto;
+     margin-bottom: 100px;
+ }
+}
